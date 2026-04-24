@@ -1,0 +1,9 @@
+[project]
+name = "income-tax-vectorless-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pageindex>=0.2.8",
+]
